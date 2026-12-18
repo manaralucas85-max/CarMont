@@ -148,6 +148,7 @@ class ClayKitImpl {
     g.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
     const out = g.toNonIndexed();
     g.dispose();
+    out.computeBoundingBox();
     out.userData.cached = true;
     this.geoCache.set(key, out);
     return out;
@@ -361,6 +362,7 @@ class ClayKitImpl {
       const merged = mergeGeometries(b.geos, false);
       b.geos.forEach((g) => g.dispose());
       if (!merged) continue;
+      merged.computeBoundingBox();
       const me = new THREE.Mesh(merged, b.mat);
       me.castShadow = true;
       me.receiveShadow = true;

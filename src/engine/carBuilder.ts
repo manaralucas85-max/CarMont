@@ -438,14 +438,14 @@ export const CarBody = {
       L: 3.3, W: 2.0, arch: true, archF: 1.15, maxNotch: 0.72, sideY: 1.15, lampY: 0.62, lampZ: 0.62, lampR: 0.21,
       roof: [-0.35, 2.06], hood: [1.05, 0.96], rearTop: [-1.5, 0.96], cabRear: -1.25, frontY: 0.55, rearY: 0.5,
       driverLocal: [-0.12, 1.12, 0.28],
-      doorRect: { x: -0.35, y: 1.05, w: 0.95, h: 0.9, handleX: -0.68, handleY: 1.08 },
+      doorRect: { x: -0.35, y: 0.815, w: 0.86, h: 0.71, handleX: -0.62, handleY: 1.0 },
       top(s) { s.lineTo(1.65, 0.75); s.quadraticCurveTo(1.65, 0.95, 1.45, 0.95); s.lineTo(0.62, 0.95); s.lineTo(0.45, 1.9); s.quadraticCurveTo(0.42, 2.05, 0.2, 2.05); s.lineTo(-1.0, 2.05); s.quadraticCurveTo(-1.2, 2.05, -1.22, 1.85); s.lineTo(-1.3, 0.95); s.lineTo(-1.6, 0.95); s.quadraticCurveTo(-1.65, 0.95, -1.65, 0.7); s.lineTo(-1.65, 0); },
     },
     sport: {
       L: 4.0, W: 1.9, arch: true, archF: 1.12, maxNotch: 0.42, sideY: 0.54, lampY: 0.42, lampZ: 0.58, lampR: 0.12,
       roof: [-0.3, 1.16], hood: [1.3, 0.68], rearTop: [-1.8, 0.76], cabRear: -1.2, frontY: 0.4, rearY: 0.4,
       driverLocal: [-0.18, 0.62, 0.26],
-      doorRect: { x: -0.25, y: 0.56, w: 1.12, h: 0.5, handleX: -0.62, handleY: 0.64 },
+      doorRect: { x: -0.3, y: 0.45, w: 1.08, h: 0.46, handleX: -0.66, handleY: 0.55 },
       top(s) { s.lineTo(2, 0.32); s.quadraticCurveTo(2, 0.5, 1.7, 0.55); s.lineTo(0.75, 0.72); s.quadraticCurveTo(0.45, 1.12, 0.05, 1.15); s.lineTo(-0.7, 1.12); s.quadraticCurveTo(-1.2, 1.05, -1.6, 0.78); s.lineTo(-1.9, 0.72); s.quadraticCurveTo(-2, 0.7, -2, 0.5); s.lineTo(-2, 0); },
     },
     buggy: {
@@ -458,28 +458,28 @@ export const CarBody = {
       L: 3.3, W: 1.9, arch: true, archF: 1.12, maxNotch: 0.68, sideY: 1.06, lampY: 0.78, lampZ: 0.6, lampR: 0.14,
       roof: [-0.5, 1.83], hood: [1.1, 1.01], rearTop: [-1.6, 1.6], cabRear: -1.55, frontY: 0.7, rearY: 0.6,
       driverLocal: [-0.18, 1.05, 0.28],
-      doorRect: { x: -0.25, y: 1.02, w: 0.9, h: 0.85, handleX: -0.56, handleY: 1.04 },
+      doorRect: { x: -0.45, y: 0.8, w: 0.93, h: 0.68, handleX: -0.74, handleY: 0.98 },
       top(s) { s.lineTo(1.65, 0.85); s.quadraticCurveTo(1.65, 1, 1.45, 1); s.lineTo(0.55, 1); s.lineTo(0.42, 1.7); s.quadraticCurveTo(0.4, 1.82, 0.2, 1.82); s.lineTo(-1.35, 1.82); s.quadraticCurveTo(-1.55, 1.82, -1.58, 1.6); s.lineTo(-1.62, 0.9); s.lineTo(-1.65, 0.6); s.lineTo(-1.65, 0); },
     },
     pickup: {
       L: 4.3, W: 1.95, arch: true, archF: 1.14, maxNotch: 0.68, sideY: 1.24, lampY: 0.72, lampZ: 0.62, lampR: 0.14,
       roof: [0, 1.89], hood: [1.5, 0.97], rearTop: [-2.1, 1.4], bed: [-1.45, 1.12], cabRear: -0.8, frontY: 0.65, rearY: 0.6,
       driverLocal: [0.02, 1.08, 0.3],
-      doorRect: { x: 0.0, y: 1.02, w: 0.94, h: 0.85, handleX: -0.32, handleY: 1.05 },
+      doorRect: { x: -0.05, y: 0.79, w: 0.93, h: 0.74, handleX: -0.34, handleY: 1.0 },
       top(s) { s.lineTo(2.15, 0.8); s.quadraticCurveTo(2.15, 0.95, 1.95, 0.95); s.lineTo(0.9, 0.98); s.lineTo(0.72, 1.75); s.quadraticCurveTo(0.7, 1.88, 0.5, 1.88); s.lineTo(-0.55, 1.88); s.quadraticCurveTo(-0.75, 1.88, -0.78, 1.7); s.lineTo(-0.82, 1.05); s.lineTo(-2.05, 1.05); s.quadraticCurveTo(-2.15, 1.05, -2.15, 0.85); s.lineTo(-2.15, 0); },
     },
     futuristic: {
       L: 4.2, W: 1.95, arch: false, skirt: 0.16, sideY: 0.58, lampY: 0.45, lampZ: 0.5, lampR: 0.1,
       roof: [-0.9, 1.2], hood: [1.3, 0.64], rearTop: [-1.9, 0.86], cabRear: -1.3, frontY: 0.45, rearY: 0.5,
       driverLocal: [-0.05, 0.68, 0.25],
-      doorRect: { x: -0.1, y: 0.54, w: 1.05, h: 0.48, handleX: -0.46, handleY: 0.64 },
+      doorRect: { x: -0.15, y: 0.4, w: 1.08, h: 0.44, handleX: -0.5, handleY: 0.5 },
       top(s) { s.lineTo(2.1, 0.25); s.quadraticCurveTo(2.15, 0.4, 1.8, 0.5); s.lineTo(0.9, 0.78); s.quadraticCurveTo(0.3, 1.25, -0.35, 1.28); s.lineTo(-1.2, 1.15); s.quadraticCurveTo(-1.9, 0.95, -2.05, 0.7); s.quadraticCurveTo(-2.12, 0.5, -2.05, 0.25); s.lineTo(-2.05, 0); },
     },
     rally: {
       L: 3.8, W: 1.9, arch: true, archF: 1.14, maxNotch: 0.6, sideY: 0.96, lampY: 0.6, lampZ: 0.6, lampR: 0.13,
       roof: [-0.45, 1.61], hood: [1.2, 0.91], rearTop: [-1.75, 1.3], cabRear: -1.5, frontY: 0.6, rearY: 0.55,
       driverLocal: [-0.22, 0.92, 0.28],
-      doorRect: { x: -0.25, y: 0.9, w: 0.98, h: 0.72, handleX: -0.58, handleY: 0.96 },
+      doorRect: { x: -0.35, y: 0.675, w: 1.13, h: 0.67, handleX: -0.72, handleY: 0.86 },
       top(s) { s.lineTo(1.9, 0.7); s.quadraticCurveTo(1.9, 0.85, 1.7, 0.87); s.lineTo(0.7, 0.92); s.lineTo(0.45, 1.5); s.quadraticCurveTo(0.4, 1.6, 0.2, 1.6); s.lineTo(-1.1, 1.58); s.quadraticCurveTo(-1.45, 1.55, -1.6, 1.25); s.lineTo(-1.85, 0.85); s.quadraticCurveTo(-1.9, 0.8, -1.9, 0.6); s.lineTo(-1.9, 0); },
     },
     race: {
@@ -640,57 +640,60 @@ export const CarBody = {
     // Helper: DRAWN car doors on BOTH sides (rounded outline + sill + 3D handle + keyhole + side mirror!)
     const addDoors = (rect: NonNullable<BodyDef['doorRect']>) => {
       for (const s of [-1, 1]) {
-        const zFace = s * (D.W / 2 + 0.036);
-        // Rounded drawn door outline using TubeGeometry along rounded rectangle path!
+        const zFace = s * (D.W / 2 + 0.018);
+        // Rounded drawn door outline seated flush on the side panel, directly below the window frame
         const hw = rect.w / 2;
         const hh = rect.h / 2;
-        const r = Math.min(0.11, hw * 0.35, hh * 0.35);
+        const rTop = Math.min(0.035, hw * 0.15, hh * 0.15);
+        const rBot = Math.min(0.11, hw * 0.35, hh * 0.35);
         const pts: THREE.Vector3[] = [];
-        const arcPts = (cx: number, cy: number, a0: number, a1: number) => {
+        const arcPts = (cx: number, cy: number, r: number, a0: number, a1: number) => {
           for (let i = 0; i <= 5; i++) {
             const a = lerp(a0, a1, i / 5);
             pts.push(V3(cx + Math.cos(a) * r, cy + Math.sin(a) * r, 0));
           }
         };
-        arcPts(hw - r, hh - r, 0, Math.PI / 2);
-        arcPts(-hw + r, hh - r, Math.PI / 2, Math.PI);
-        arcPts(-hw + r, -hh + r, Math.PI, Math.PI * 1.5);
-        arcPts(hw - r, -hh + r, Math.PI * 1.5, Math.PI * 2);
-        const curve = new THREE.CatmullRomCurve3(pts, true, 'catmullrom', 0.15);
+        arcPts(hw - rTop, hh - rTop, rTop, 0, Math.PI / 2);
+        arcPts(-hw + rTop, hh - rTop, rTop, Math.PI / 2, Math.PI);
+        arcPts(-hw + rBot, -hh + rBot, rBot, Math.PI, Math.PI * 1.5);
+        arcPts(hw - rBot, -hh + rBot, rBot, Math.PI * 1.5, Math.PI * 2);
+        const curve = new THREE.CatmullRomCurve3(pts, true, 'catmullrom', 0.12);
         const seamMesh = new THREE.Mesh(
-          new THREE.TubeGeometry(curve, 36, 0.018, 6, true),
+          new THREE.TubeGeometry(curve, 36, 0.016, 6, true),
           gasketMat
         );
         seamMesh.position.set(rect.x, rect.y, zFace);
         trim.add(seamMesh);
 
         // Lower horizontal door molding line (adds car body definition)
-        const crease = ClayKit.mesh(ClayKit.box(rect.w * 0.86, 0.035, 0.025, 0.01, 0), ClayKit.mat('#FFFFFF', { rough: 0.4, opacity: 0.4, transparent: true }));
-        crease.position.set(rect.x, rect.y - hh + 0.12, zFace + s * 0.008);
+        const crease = ClayKit.mesh(ClayKit.box(rect.w * 0.84, 0.03, 0.02, 0.01, 0), ClayKit.mat('#FFFFFF', { rough: 0.4, opacity: 0.4, transparent: true }));
+        crease.position.set(rect.x, rect.y - hh + 0.11, zFace + s * 0.006);
         group.add(crease);
 
-        // 3D Door handle bezel + chrome lever + tiny keyhole dot
-        const bezel = ClayKit.mesh(ClayKit.box(0.22, 0.08, 0.03, 0.02, 0), gasketMat);
-        bezel.position.set(rect.handleX, rect.handleY, zFace + s * 0.012);
+        // 3D Door handle bezel + chrome lever + tiny keyhole dot seated inside upper-rear door
+        const handleY = Math.min(rect.handleY, rect.y + hh - 0.13);
+        const bezel = ClayKit.mesh(ClayKit.box(0.2, 0.075, 0.028, 0.02, 0), gasketMat);
+        bezel.position.set(rect.handleX, handleY, zFace + s * 0.01);
         trim.add(bezel);
-        const lever = ClayKit.mesh(ClayKit.cap(0.026, 0.14), chromeMat);
+        const lever = ClayKit.mesh(ClayKit.cap(0.024, 0.13), chromeMat);
         lever.rotation.z = Math.PI / 2;
-        lever.position.set(rect.handleX, rect.handleY, zFace + s * 0.044);
+        lever.position.set(rect.handleX, handleY, zFace + s * 0.038);
         trim.add(lever);
-        const keyhole = ClayKit.mesh(ClayKit.cyl(0.014, 0.014, 0.02, 8), chromeMat);
+        const keyhole = ClayKit.mesh(ClayKit.cyl(0.013, 0.013, 0.018, 8), chromeMat);
         keyhole.rotation.x = Math.PI / 2;
-        keyhole.position.set(rect.handleX - 0.07, rect.handleY - 0.07, zFace + s * 0.014);
+        keyhole.position.set(rect.handleX - 0.06, handleY - 0.07, zFace + s * 0.012);
         trim.add(keyhole);
 
-        // Cute rounded side-view mirror
-        const mirrorArm = ClayKit.mesh(ClayKit.cap(0.025, 0.11), gasketMat);
+        // Cute rounded side-view mirror mounted cleanly at the front-top corner below the window
+        const mirrorArm = ClayKit.mesh(ClayKit.cap(0.024, 0.11), gasketMat);
         mirrorArm.rotation.x = Math.PI / 2;
-        mirrorArm.position.set(rect.x + hw - 0.04, rect.y + hh - 0.18, zFace + s * 0.06);
+        mirrorArm.position.set(rect.x + hw - 0.06, rect.y + hh - 0.03, zFace + s * 0.06);
         trim.add(mirrorArm);
-        const mirrorCap = ClayKit.mesh(ClayKit.sph(0.085, 0.65, 0.78, 1.15), shellMat);
-        mirrorCap.position.set(rect.x + hw - 0.04, rect.y + hh - 0.16, zFace + s * 0.16);
+        const mirrorMat = ClayKit.ownMat(cfg.paint.a, { rough: 0.72, env: 0.5 });
+        const mirrorCap = ClayKit.mesh(ClayKit.sph(0.085, 0.65, 0.78, 1.15), mirrorMat);
+        mirrorCap.position.set(rect.x + hw - 0.06, rect.y + hh - 0.01, zFace + s * 0.16);
         group.add(mirrorCap);
-        paintables.push({ mesh: mirrorCap, mat: shellMat, role: 'main' });
+        paintables.push({ mesh: mirrorCap, mat: mirrorMat, role: 'main' });
       }
     };
 
@@ -1499,6 +1502,7 @@ export function buildCar(cfg: CarConfig, thumb = false): BuiltCar {
       if (p.role === 'stripe') p.mesh.visible = m === 'stripes';
       if (p.isShell && (m === 'gradient' || m === 'split')) {
         const pos = p.mesh.geometry.attributes.position;
+        if (!p.mesh.geometry.boundingBox) p.mesh.geometry.computeBoundingBox();
         const bb = p.mesh.geometry.boundingBox!;
         const n = pos.count;
         if (!p.vtarget || p.vtarget.length !== n * 3) {
